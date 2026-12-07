@@ -17,19 +17,19 @@ function ProjectCard({ p }) {
           <p className="project-summary">{p.summary}</p>
         </div>
 
-        <div className="project-case">
-          <div className="case-block">
-            <span className="case-label">Problema</span>
-            <p>{p.problem}</p>
-          </div>
-          <div className="case-block">
-            <span className="case-label">Solução desenvolvida</span>
-            <p>{p.solution}</p>
-          </div>
-        </div>
-
         {expanded && (
           <>
+            <div className="project-case">
+              <div className="case-block">
+                <span className="case-label">Problema</span>
+                <p>{p.problem}</p>
+              </div>
+              <div className="case-block">
+                <span className="case-label">Solução desenvolvida</span>
+                <p>{p.solution}</p>
+              </div>
+            </div>
+
             <div className="case-block">
               <span className="case-label">Principais funcionalidades</span>
               <ul className="feature-list">
